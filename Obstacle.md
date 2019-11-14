@@ -1,7 +1,7 @@
 # Overview
 Obstacles are objects or areas the player must avoid touching or they get a game over condition.
 * The obstacles are stationary 
-* If the ball avatar touches any part of the obstacle hit box, its game over.
+* If the ball avatar touches any part of the obstacle hit box, its [game over](https://github.com/LordSapling/ice_cold_beer/wiki/Game-Over-Condition).
 
 # Art
 
