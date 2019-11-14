@@ -6,4 +6,4 @@ Obstacles are objects or areas the player must avoid touching or they get a game
 # Art
 
 The obstacle is an asteroid or some other space debris the player must avoid
-Insert Obstacle image here
+* Insert Obstacle image here
